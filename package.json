@@ -1,0 +1,9 @@
+{
+  "name": "cicd-demo",
+  "version": "1.0.0",
+  "description": "Beginner CI/CD project",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
